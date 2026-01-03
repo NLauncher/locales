@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Deutsch",
+    "file": "de.json"
+  },
+  {
+    "name": "Русский",
+    "file": "ru.json"
+  },
+  {
+    "name": "Беларуская",
+    "file": "be.json"
+  },
+  {
+    "name": "Українська",
+    "file": "uk.json"
+  },
+  {
+    "name": "Polski",
+    "file": "pl.json"
+  },
+  {
+    "name": "Português",
+    "file": "pt.json"
+  },
+  {
+    "name": "简体中文",
+    "file": "zh_CN.json"
+  }
+]
